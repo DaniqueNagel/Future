@@ -132,6 +132,8 @@ button:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
 .swatches button.on{outline:4px solid var(--ink);outline-offset:3px}
 .acts button{height:50px;padding:0 14px;border-radius:14px;font-size:20px;font-weight:800;background:#eef1f7;box-shadow:0 4px 0 #c9cfdc}
 .acts #boom{background:#ffd2cf;box-shadow:0 4px 0 #e39a94}
+.acts #erase.on{background:var(--yellow);box-shadow:0 4px 0 #b48f00;outline:4px solid var(--ink)}
+#bc.erasing{cursor:crosshair}
 
 @media (max-width:640px){
   .modes{grid-template-columns:1fr}
@@ -193,7 +195,7 @@ button:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
   <div id="toolbar">
     <div class="pieces" id="pieces"></div>
     <div class="swatches" id="swatches"></div>
-    <div class="acts"><button id="undo">↩️ Terug</button><button id="boom">💥 Omgooien</button></div>
+    <div class="acts"><button id="undo" title="Laatste blok weghalen (Backspace)">↩️ Terug</button><button id="erase" title="Klik op een blok om het weg te halen">🧽 Weghalen</button><button id="boom">💥 Omgooien</button></div>
   </div>
 </div>
 
@@ -762,7 +764,7 @@ function buildToolbar(){
     b.setAttribute('aria-label',P.label);b.title=P.label;b.classList.toggle('on',B.piece===k);if(!open)b.classList.add('locked');
     const cv=document.createElement('canvas');cv.width=116;cv.height=88;b.appendChild(cv);drawIcon(cv,k);
     if(!open){const sp=document.createElement('span');sp.className='lock';sp.textContent='🔒'+pr.at;b.appendChild(sp)}
-    b.onclick=()=>{if(!open){sfx.bad();speak(`Nog ${pr.at-stars} sterren, dan krijg je ${P.label}`);return}B.piece=k;buildToolbar();speak(P.label)};pc.appendChild(b)}
+    b.onclick=()=>{if(!open){sfx.bad();speak(`Nog ${pr.at-stars} sterren, dan krijg je ${P.label}`);return}B.piece=k;setErase(false);buildToolbar();speak(P.label)};pc.appendChild(b)}
   const sw=$('#swatches');sw.innerHTML='';
   BCOL.forEach(o=>{const b=document.createElement('button');b.style.background=o.c;b.setAttribute('aria-label',o.n);b.classList.toggle('on',B.color===o.c);b.onclick=()=>{B.color=o.c;buildToolbar();speak(o.n)};sw.appendChild(b)});
 }
@@ -792,9 +794,9 @@ function drawBlock(c,b,x,y,cell){
   brick(c,x+1,y+cell*.12,w-2,h-cell*.12,col,P.w);
 }
 function hoverCol(px){const L=bl(),P=PIECES[B.piece];return clamp(Math.round((px-L.ox)/L.cell-P.w/2),0,COLS-P.w)}
-bc.addEventListener('pointermove',e=>{const r=bc.getBoundingClientRect();B.hover=hoverCol(e.clientX-r.left)});
+bc.addEventListener('pointermove',e=>{const r=bc.getBoundingClientRect();B.px=e.clientX-r.left;B.py=e.clientY-r.top;B.hover=hoverCol(B.px)});
 bc.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')B.hover=null});
-bc.addEventListener('pointerup',e=>{ac();if(B.boom||!$('#prizePop').hidden)return;const r=bc.getBoundingClientRect();const col=hoverCol(e.clientX-r.left);B.hover=col;place(col)});
+bc.addEventListener('pointerup',e=>{ac();if(B.boom||!$('#prizePop').hidden)return;const r=bc.getBoundingClientRect();B.px=e.clientX-r.left;B.py=e.clientY-r.top;if(B.erase){removeBlock(blockAt(B.px,B.py));return}const col=hoverCol(B.px);B.hover=col;place(col)});
 function place(col){
   const P=PIECES[B.piece],h=heights();let base=0;for(let i=col;i<col+P.w;i++)base=Math.max(base,h[i]);
   if(base+P.h>ROWS){sfx.bad();speak('Te hoog!');return}
@@ -816,7 +818,16 @@ function doBoom(){
   const L=bl(),mid=COLS/2;
   B.boom={t:0,list:B.blocks.map(b=>({b,dx:0,dy:0,vx:((b.c+b.w/2)-mid)*L.cell*1.4+(Math.random()-.5)*L.cell*6,vy:-(3+Math.random()*7)*L.cell,r:0,vr:(Math.random()-.5)*10}))};
 }
-$('#undo').onclick=()=>{if(B.boom)return;B.blocks.pop();sfx.move();checkCh()};
+// blok onder de muis/vinger (bovenste eerst)
+function blockAt(px,py){if(px==null)return null;const L=bl(),gx=(px-L.ox)/L.cell,gy=(L.gy-py)/L.cell;for(let i=B.blocks.length-1;i>=0;i--){const b=B.blocks[i];if(gx>=b.c&&gx<b.c+b.w&&gy>=b.y-.05&&gy<=b.y+b.h+.15)return b}return null}
+// na het weghalen zakt alles wat los hangt naar beneden
+function settle(){const placed=[];for(const b of B.blocks.slice().sort((a,c)=>a.y-c.y)){const h=heights(placed);let base=0;for(let i=b.c;i<b.c+b.w;i++)base=Math.max(base,h[i]);if(base<b.y-1e-6){b.y=base;b.born=B.t}placed.push(b)}}
+function removeBlock(b){if(!b||B.boom){if(!b)sfx.bad();return}B.blocks.splice(B.blocks.indexOf(b),1);settle();tone(500,.12,'triangle',.12,200);speak(String(B.blocks.length));checkCh()}
+function undo(){if(B.boom||!B.blocks.length)return;B.blocks.pop();sfx.move();checkCh()}
+function setErase(v){B.erase=v;$('#erase').classList.toggle('on',v);bc.classList.toggle('erasing',v);if(v)speak('Klik op een blok om het weg te halen')}
+$('#undo').onclick=undo;
+$('#erase').onclick=()=>setErase(!B.erase);
+addEventListener('keydown',e=>{if(screen!=='build')return;if(e.key==='Backspace'||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z')){e.preventDefault();undo()}});
 $('#boom').onclick=doBoom;
 $('#sayCh').onclick=()=>{if(B.ch)speak(B.ch.say)};
 $('#newCh').onclick=()=>{newChallenge();speak(B.ch.say)};
@@ -890,7 +901,8 @@ function drawBuild(){
   if(B.boom){for(const q of B.boom.list){const b=q.b,P=PIECES[b.p];const x=L.ox+b.c*cell+q.dx,y=L.gy-(b.y+P.h)*cell+q.dy;c.save();c.translate(x+P.w*cell/2,y+P.h*cell/2);c.rotate(q.r);drawBlock(c,b,-P.w*cell/2,-P.h*cell/2,cell);c.restore()}}
   else for(const b of B.blocks){const P=PIECES[b.p];const fall=Math.max(0,1-(B.t-b.born)/.18);const x=L.ox+b.c*cell,y=L.gy-(b.y+P.h)*cell-fall*fall*cell*3;drawBlock(c,b,x,y,cell)}
   // spookblok
-  if(B.hover!=null&&!B.boom){const P=PIECES[B.piece],h=heights();let base=0;for(let i=B.hover;i<B.hover+P.w;i++)base=Math.max(base,h[i]);
+  if(B.erase&&!B.boom){const hb=blockAt(B.px,B.py);if(hb){const P=PIECES[hb.p],x=L.ox+hb.c*cell,y=L.gy-(hb.y+P.h)*cell;c.strokeStyle='#e3342f';c.lineWidth=4;c.setLineDash([8,6]);rr(c,x-3,y-cell*.2,P.w*cell+6,P.h*cell+cell*.2+3,8);c.stroke();c.setLineDash([]);outlined(c,'✖',x+P.w*cell/2,y+P.h*cell/2,cell*.6,'#e3342f','#fff')}}
+  if(B.hover!=null&&!B.boom&&!B.erase){const P=PIECES[B.piece],h=heights();let base=0;for(let i=B.hover;i<B.hover+P.w;i++)base=Math.max(base,h[i]);
     c.save();c.globalAlpha=.4+.1*Math.sin(B.t*6);const too=base+P.h>ROWS;drawBlock(c,{p:B.piece,color:too?'#888888':B.color},L.ox+B.hover*cell,L.gy-(Math.min(base,ROWS-P.h)+P.h)*cell,cell);c.restore()}
   // teller
   c.font=`800 ${Math.max(18,cell*.6)}px ${FONT}`;c.textAlign='right';c.textBaseline='top';c.fillStyle='#1c2340';
