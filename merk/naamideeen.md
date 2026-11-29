@@ -1228,3 +1228,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Props | Spullen op het podium. | In het Engels ook waardering: "props to you". En in software een bouwsteen (React-props). |
 
 **Top drie:** Opmaat, Rol en Souffleur.
+
+## 29 november 2026
+
+**Invalshoek:** koffie en thee. Over AI praat je het makkelijkst bij een kop koffie: geen zware training, maar een warm gesprek aan tafel. Woorden uit de koffiepauze met een tweede laag.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Boon | Een koffieboon. | In het Engels betekent "a boon" een zegen, iets wat je echt helpt. Zacht en rond. |
+| Mok | Een grote beker koffie. | Warm en gewoon, zonder poespas. Let op: "mokken" is ook chagrijnig zijn. |
+| Filter | Het koffiefilter. | In AI en data filter je de ruis eruit. Jij haalt het nuttige uit alle drukte. |
+| Drip | Koffie die langzaam doorloopt. | Rustig, druppel voor druppel leren. Ook een reeks e-mails die je automatisch verstuurt (drip-campagne). |
+| Grind | Koffie malen. | "The daily grind": het saaie werk elke dag. AI neemt dat van je over. |
+| Thee | Thee. | In oud Engels betekent "thee" jij. Persoonlijk en heel Nederlands. |
+| Steep | Thee laten trekken. | In het Engels ook "steil", zoals een steile leercurve. Jij maakt die minder steil. |
+| Infuse | Iets laten intrekken. | AI die je werk doortrekt, zonder dat het overneemt. |
+| Kom | Een kom koffie. | Ook "kom!": een uitnodiging om erbij te komen zitten. |
+| Refill | Bijschenken. | Nieuwe energie en nieuwe tijd. AI vult je dag weer aan. |
+| Steam | Stoom van de melk. | STEAM staat ook voor wetenschap, techniek en kunst samen. Jij komt uit de kunst en gaat de techniek in. Let op: ook een gameplatform. |
+| Perk | Kort voor percoleren: koffie zetten. | "Perks" zijn voordelen, en "perk up" betekent opfleuren. |
+| Buzz | Het gezoem van de koffiemachine en de cafeïnekick. | Ook de ophef rond AI. Jij maakt van buzz iets bruikbaars. Let op: kan als hype klinken. |
+| Café | Een plek om koffie te drinken. | Zoals een Repair Café: hier kom je met je vragen, en ga je weg met iets dat werkt. |
+| Grounds | Koffiedik. | Koffiedik kijken is gokken. AI is geen gok als je het goed leert. "Grounds" betekent ook basis. |
+
+**Top drie:** Boon, Kom en Steam.
