@@ -1252,3 +1252,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Grounds | Koffiedik. | Koffiedik kijken is gokken. AI is geen gok als je het goed leert. "Grounds" betekent ook basis. |
 
 **Top drie:** Boon, Kom en Steam.
+
+## 30 november 2026
+
+**Invalshoek:** samen en maatjes. Je wilt geen leraar zijn die van bovenaf uitlegt, maar iemand die naast je zit. Woorden voor de mensen met wie je iets samen doet.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Ally | Bondgenoot. | De eerste twee letters lijken in veel lettertypes op "AI". Een bondgenoot in AI. |
+| Buddy | Maatje. | Het buddysysteem: je doet het niet alleen. Let op: klinkt wat informeel. |
+| Pal | Vriend, maatje. | Kort en vriendelijk. Ook een oude standaard voor beeldsignalen (PAL). |
+| Crew | Een team dat samenwerkt. | Mensen en AI samen in één crew. |
+| Kompaan | Een oud woord voor kameraad, iemand die met je meetrekt. | Volwassen en warm. Je reisgenoot op weg naar AI. |
+| Gezel | De stap tussen leerling en meester in een vak. | Je klanten worden gezel in AI: geen beginner meer, en ze kunnen het zelf. |
+| Buur | Buurman of buurvrouw. | "Beter een goede buur dan een verre vriend": hulp die dichtbij is. |
+| Sidekick | Een trouwe helper naast de held. | De klant is de held, AI is de sidekick. |
+| Folk | Gewone mensen. | AI voor gewone mensen, niet alleen voor techneuten. |
+| Gilde | Een vereniging van vakmensen. | Vakmensen die elkaar helpen en samen beter worden. |
+| Samen | Samen. | Wat je belooft in één woord: je doet het niet alleen. |
+| Hand | Een helpende hand. | "Een handje helpen": klein, dichtbij en praktisch. |
+| Schakel | Een verbinding tussen twee delen. | Jij bent de schakel tussen mensen en techniek. |
+| Pair | Een paar. | "Pair programming": met z'n tweeën aan één scherm werken. Zo werk je ook met AI. |
+| Twin | Tweeling. | Een "digital twin" is een digitale kopie. AI als je tweelingwerker. |
+
+**Top drie:** Ally, Kompaan en Gezel.
