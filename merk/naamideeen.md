@@ -1276,3 +1276,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Twin | Tweeling. | Een "digital twin" is een digitale kopie. AI als je tweelingwerker. |
 
 **Top drie:** Ally, Kompaan en Gezel.
+
+## 1 december 2026
+
+**Invalshoek:** horen en luisteren. Goed advies begint met luisteren: wat doet iemand, waar loopt die op vast? Pas daarna komt de AI. Woorden over luisteren en gehoord worden.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Oor | Het oor. | "Een luisterend oor": eerst luisteren, dan pas adviseren. Kort en rond. |
+| Luister | Luisteren. | "Luister" betekent ook glans, zoals in "luister bijzetten". Je luistert en je laat het werk stralen. |
+| Fluister | Zacht praten. | AI die je zachtjes de goede richting in fluistert, niet schreeuwt. |
+| Whisper | Fluisteren in het Engels. | Ook de naam van een bekend AI-model dat spraak omzet naar tekst. Let op: dat model is van een ander bedrijf. |
+| Hoor | Het woordje dat iets zachter maakt: "Dat kan best, hoor." | Heel Nederlands en geruststellend. "Het lukt je wel, hoor." |
+| Aandacht | Aandacht. | Het artikel waarmee de huidige AI begon heet "Attention is all you need". Aandacht is ook wat jij je klanten geeft. |
+| Attent | Oplettend en zorgzaam. | Je denkt mee en let op wat iemand nodig heeft. |
+| Gehoor | Het vermogen om te horen. | "Gehoor geven aan": je reageert op wat iemand vraagt. |
+| Heard | Gehoord. | In de keuken roept de kok "Heard!" als de bestelling binnen is. En klanten voelen zich gehoord. |
+| Aha | Het moment dat je iets snapt. | Het aha-moment: daar draait een goede uitleg om. |
+| Vibe | Sfeer en gevoel. | "Vibe coding": software maken door met AI te praten. Een heel nieuwe AI-term. |
+| Sound | Geluid. | In het Engels ook degelijk en betrouwbaar: "sound advice". |
+| Kanaal | Een kanaal, voor water of voor signalen. | Jij brengt AI via één helder kanaal bij mensen. |
+| Hum | Zacht neuriën. | Rustig bezig zijn terwijl het werk vanzelf gaat. |
+| Ruis | Het geruis tussen zenders. | Jij haalt de ruis weg, zodat het signaal overblijft. Let op: het woord zelf is wat negatief. |
+
+**Top drie:** Oor, Luister en Aandacht.
