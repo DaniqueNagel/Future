@@ -1300,3 +1300,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Ruis | Het geruis tussen zenders. | Jij haalt de ruis weg, zodat het signaal overblijft. Let op: het woord zelf is wat negatief. |
 
 **Top drie:** Oor, Luister en Aandacht.
+
+## 2 december 2026
+
+**Invalshoek:** boeken en de bibliotheek. AI is een enorme bibliotheek waarin je makkelijk verdwaalt. Jij bent de bibliothecaris die weet waar het goede boek staat. Woorden uit boeken en verhalen met een tweede laag.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Novel | Een roman. | In het Engels betekent "novel" ook nieuw en origineel. Een nieuw verhaal. |
+| Lemma | Een trefwoord in een woordenboek. | In taal-AI is een lemma de basisvorm van een woord. In wiskunde is het een hulpstelling: een stap die het grote bewijs mogelijk maakt. |
+| Fabel | Een kort verhaal met een les. | Ook een verzinsel: "dat is een fabel". Jij prikt de fabels over AI door. |
+| Hoofdstuk | Een deel van een boek. | "Een nieuw hoofdstuk" in je werk, en jij helpt het te schrijven. |
+| Proloog | De inleiding van een verhaal. | Het begin, nog voor het echte verhaal start. Je eerste stap in AI. |
+| Leeszaal | Een rustige zaal om te lezen. | Een stille plek om in je eigen tempo te leren. |
+| Stack | Een stapel boeken. | In techniek is je "stack" de set tools waarmee je werkt. Jij helpt mensen hun AI-stack te kiezen. |
+| Blad | Een bladzijde. | "Een nieuw blad omslaan": een frisse start. |
+| Kaft | De buitenkant van een boek. | "Van kaft tot kaft": je begeleidt mensen van begin tot eind. |
+| Saga | Een lang verhaal over generaties. | Een groot verhaal dat steeds verdergaat, zoals AI. |
+| Verhaal | Een verhaal. | Iedereen heeft een eigen verhaal met AI. Jij helpt het een goed verhaal te maken. |
+| Story | Een verhaal in het Engels. | Ook een "user story" in ontwerp en software: wat wil de gebruiker? Jouw vak. |
+| Bundel | Een verzameling verhalen of gedichten. | In software is een bundle een pakket dat bij elkaar hoort. Alles wat je nodig hebt in één bundel. |
+| Druk | Een uitgave van een boek. | Een nieuwe druk is een verbeterde versie. Let op: "druk" betekent ook stress. |
+| Kroniek | Een verslag van wat er gebeurt. | Je houdt bij wat er in AI verandert, zodat je klanten dat niet hoeven te doen. |
+
+**Top drie:** Novel, Lemma en Fabel.
