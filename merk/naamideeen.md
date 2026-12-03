@@ -1324,3 +1324,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Kroniek | Een verslag van wat er gebeurt. | Je houdt bij wat er in AI verandert, zodat je klanten dat niet hoeven te doen. |
 
 **Top drie:** Novel, Lemma en Fabel.
+
+## 3 december 2026
+
+**Invalshoek:** cadeaus en feest. Het is december: pakjes, surprises en gedichten. AI goed leren gebruiken voelt als een cadeau dat je pas echt waardeert als je het hebt uitgepakt.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Gave | Een gave: een talent of een geschenk. | "Een gave hebben" voor iets. En in gewone taal ook iets gaafs. |
+| Present | Een cadeau in het Engels. | Ook "aanwezig" en "het heden". AI is een cadeau voor nu, en jij bent erbij. |
+| Strik | Het lint om een cadeau. | "Het strikje erom": jij maakt het af. "Strikken" betekent ook iemand overhalen. |
+| Wens | Een wens. | Wat wil jij met AI? Jij helpt die wens waar te maken. |
+| Unbox | Een cadeau of nieuw product uitpakken. | Unboxing: samen ontdekken wat er in AI zit. |
+| Surprise | Het Sinterklaascadeau dat je zelf maakt. | Heel Nederlands: creatief, persoonlijk en met een knipoog. Net als jij. |
+| Glans | Glans. | AI geeft je werk net dat beetje extra glans. |
+| Talent | Talent. | AI vervangt je talent niet, het laat het juist meer zien. |
+| Treat | Een traktatie. | Iets fijns voor jezelf: tijd terug. In het Engels ook "behandelen": goed met mensen omgaan. |
+| Proost | Wat je zegt als je het glas heft. | Iets vieren: het eerste dat met AI lukt. |
+| Wonder | Een wonder, en je verwonderen. | AI voelt als een wonder. Jij laat zien hoe het werkt, en de verwondering blijft. |
+| Magie | Magie. | "AI is geen magie": jij maakt het begrijpelijk. Een naam met een knipoog. |
+| Joy | Vreugde. | Werk met meer plezier, omdat het saaie werk weg is. |
+| Gedicht | Het Sinterklaasgedicht. | AI kan rijmen, maar jij leert mensen er iets persoonlijks van te maken. |
+| Wrap | Inpakken. | "That's a wrap": klaar, af en opgeleverd. |
+
+**Top drie:** Gave, Present en Wonder.
