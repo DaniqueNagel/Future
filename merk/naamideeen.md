@@ -1348,3 +1348,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Wrap | Inpakken. | "That's a wrap": klaar, af en opgeleverd. |
 
 **Top drie:** Gave, Present en Wonder.
+
+## 4 december 2026
+
+**Invalshoek:** spiegels en glas. AI werkt een beetje als een spiegel: wat je erin stopt, komt terug. Glas laat licht door en maakt zichtbaar wat erachter zit. Woorden over weerspiegelen en doorzien.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Spiegel | Een spiegel. | AI houdt je een spiegel voor: wat je vraagt, bepaalt wat je krijgt. Jij leert mensen goed te kijken. |
+| Reflect | Weerspiegelen en nadenken. | AI laat je reflecteren op je eigen werk. Even stilstaan voordat je verdergaat. |
+| Facet | Een geslepen vlak van een edelsteen. | Alle facetten van AI. In ontwerp zijn facetten ook de filters waarmee je zoekt. |
+| Spectrum | Alle kleuren van het licht. | Het hele spectrum van AI, van simpel tot slim. Jouw ontwerpachtergrond, want kleur is jouw vak. |
+| Ruit | Een glasplaat in een raam. | Ook de vorm van een ruit: een diamantje. Je kijkt erdoor naar buiten. |
+| Pane | Een glasplaat in het Engels. | In software is een "pane" een paneel van je scherm. Jouw ontwerpvak. |
+| Kijker | Een verrekijker. | "In de kijker spelen": jij zet AI in de kijker, en je ziet verder. |
+| Drop | Een druppel. | "Drag and drop": iets op zijn plek slepen. En Nederlandse drop: heel Hollands. |
+| Doorkijk | Een zicht ergens doorheen. | Jij geeft een doorkijkje in hoe AI werkt, zodat het geen zwarte doos meer is. |
+| Inzicht | Begrip. | Wat je klanten na een sessie hebben: inzicht. Let op: vrij letterlijk. |
+| Weerschijn | Licht dat terugkaatst. | Jouw werk straalt af op dat van je klant. |
+| Sprankel | Een vonkje, iets levendigs. | "Sprankelend": fris en vrolijk werk, met meer energie. |
+| Glimmer | Een zwak schijnsel. | "A glimmer of hope": het eerste lichtje dat zegt dat het gaat lukken. |
+| Lijst | Een lijst om een schilderij. | De lijst maakt het beeld af. En "een lijstje": een overzichtelijke takenlijst. |
+| Image | Een beeld en een imago. | AI maakt ook beelden. En jij helpt bedrijven hun imago mee te nemen in AI. |
+
+**Top drie:** Spiegel, Facet en Doorkijk.
