@@ -1372,3 +1372,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Image | Een beeld en een imago. | AI maakt ook beelden. En jij helpt bedrijven hun imago mee te nemen in AI. |
 
 **Top drie:** Spiegel, Facet en Doorkijk.
+
+## 5 december 2026
+
+**Invalshoek:** school en leren. Je geeft geen saaie cursus, maar je wilt dat mensen echt iets leren. Woorden uit het klaslokaal, met een volwassen tweede laag.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Krul | De krul die een juf onder goed werk zet. | Een compliment op papier: "goed gedaan". Rond, zacht en heel Nederlands. |
+| Begrip | Snappen hoe iets werkt. | Ook begrip voor elkaar: geduld met mensen die AI eng vinden. |
+| Practice | Oefenen. | In het Engels is "a practice" ook een praktijk, zoals een eigen zaak. Oefenen en je eigen praktijk. |
+| Les | Een les. | Kort en duidelijk. "Een les leren" en "les geven". |
+| Klas | Een groep leerlingen. | "Klasse!" betekent ook: heel goed. Een eigen klas, met stijl. |
+| Tutor | Een persoonlijke begeleider. | Een AI-tutor is een bekend begrip. Jij bent de menselijke tutor ernaast. |
+| Mentor | Een ervaren begeleider. | Iemand die meekijkt en je verder helpt, ook na de les. |
+| Leergang | Een reeks lessen die bij elkaar horen. | Stap voor stap, in je eigen tempo. Past bij je leerroute. |
+| Quiz | Een speelse vragenronde. | Leren met een glimlach. AI beantwoordt ook vragen, en jij leert mensen de goede te stellen. |
+| Stempel | Het stempel op je huiswerk. | "Je stempel drukken op iets": AI gebruiken op je eigen manier. |
+| Schrift | Een schrift om in te schrijven. | Ook "het schrift": geschreven taal. Daar draait AI om. |
+| Abc | Het alfabet. | "Het abc van AI": de basis, zonder moeilijke woorden. |
+| Proef | Een proefje of toets. | Ook proeven: iets uitproberen voor je beslist. Een proefles. |
+| Campus | Het terrein van een school. | Een plek waar je samen leert. Klinkt wel wat groot. |
+| Cijfer | Een cijfer op je rapport. | AI rekent met cijfers. Jij helpt mensen zichzelf een goed cijfer te geven. |
+
+**Top drie:** Krul, Begrip en Practice.
