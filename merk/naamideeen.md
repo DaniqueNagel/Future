@@ -1396,3 +1396,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Cijfer | Een cijfer op je rapport. | AI rekent met cijfers. Jij helpt mensen zichzelf een goed cijfer te geven. |
 
 **Top drie:** Krul, Begrip en Practice.
+
+## 6 december 2026
+
+**Invalshoek:** lichaam en handen. AI leer je niet uit een boek, maar door het te doen: hands-on. Woorden over het lichaam, vastpakken en gebaren, met een tweede laag in werk of techniek.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Hold | Vasthouden. | Houvast geven als alles snel verandert. "Hold on": wacht even, we doen het rustig. |
+| Steun | Steun, ondersteuning. | "Steun in de rug": jij staat achter de ondernemer, niet ervoor. |
+| Hart | Het hart. | "Met hart en ziel", en jij brengt het hart van de zaak terug in het werk met AI. |
+| Embrace | Omarmen. | "Embrace AI": niet bang zijn, maar het omarmen. Zacht en open in klank. |
+| Vinger | Een vinger. | "De vinger op de zere plek leggen": precies zien waar AI helpt. Ook: met één vinger een app bedienen. |
+| Gebaar | Een gebaar. | Gebaren besturen je telefoon. En "een mooi gebaar": iets aardigs voor een ander doen. |
+| Nudge | Een duwtje in de goede richting. | De nudge-theorie uit de gedragseconomie: kleine zetjes, grote verandering. |
+| Grasp | Vastpakken én begrijpen. | "Get a grasp of AI": AI echt snappen. |
+| Schouder | Een schouder. | "Schouder aan schouder": je werkt naast iemand, niet erboven. |
+| Handle | Een handvat. | Ook "iets aankunnen" ("I can handle it"), en in tech is je handle je gebruikersnaam (@naam). |
+| Feel | Gevoel. | "Get a feel for it": gevoel krijgen voor AI, zonder dat je alles technisch hoeft te snappen. |
+| Raak | Raak! Precies goed. | Raak vragen stellen, en daarmee een raak antwoord van AI krijgen. |
+| Oog | Een oog. | "Oog voor detail" en "oog voor mensen": wat je als ontwerper meebrengt. |
+| Skin | Huid. | In software is een skin het uiterlijk van een app: design ontmoet techniek. Misschien wat vreemd als naam. |
+| Spier | Een spier. | Spiergeheugen: oefenen tot AI gebruiken vanzelf gaat. |
+
+**Top drie:** Grasp, Nudge en Handle.
