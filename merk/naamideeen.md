@@ -1420,3 +1420,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Spier | Een spier. | Spiergeheugen: oefenen tot AI gebruiken vanzelf gaat. |
 
 **Top drie:** Grasp, Nudge en Handle.
+
+## 7 december 2026
+
+**Invalshoek:** smaak en geur. Zien, horen en voelen kwamen al aan bod, proeven en ruiken nog niet. AI leer je door eraan te proeven, en een goede adviseur heeft er een neus voor. Woorden uit de keuken van smaak en geur, met een tweede laag.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Scent | Geur. | "On the scent": op het spoor van iets. Jij zet mensen op het goede AI-spoor. |
+| Savor | Proeven, genieten. | Klinkt als "savvy" (slim, handig). En AI geeft je tijd terug om ergens van te genieten. |
+| Vleug | Een vleug, een vleugje. | Een vleug AI: niet te veel, precies genoeg. Zacht en Nederlands. |
+| Essence | De essentie, de kern. | Je brengt AI terug tot wat er echt toe doet. Ook: een geurextract. |
+| Tijm | Het kruid tijm. | In het Engels is het thyme, dat klinkt als time. AI geeft je tijd terug. |
+| Anijs | Het kruid anijs. | Klinkt als "a nice": a nice way to learn AI. Een speelse woordgrap. |
+| Gember | Gember. | Gember geeft een frisse kick en maakt je wakker, net als een goede AI-sessie. |
+| Hap | Een hap. | AI in hapklare brokken: kleine stukjes die je makkelijk verwerkt. |
+| Bite | Een hap. | Klinkt precies als byte, de kleinste eenheid in een computer. Een hap techniek. |
+| Sweet | Zoet. | "The sweet spot": de plek waar AI je het meest oplevert. |
+| Garnish | Garnering. | De finishing touch: AI als het laatste beetje dat het werk afmaakt. |
+| Nose | Neus. | "A nose for it": een neus voor wat werkt. Dat heb jij voor AI. |
+| Extract | Een extract. | Het beste eruit halen. In data betekent extract ook gegevens eruit halen. Klinkt wel wat hard. |
+| Citrus | Citrusvrucht. | Fris en helder, een frisse blik op AI. |
+| Kaneel | Kaneel. | Warm en vertrouwd. Ook in december, met speculaas, voelt het meteen gezellig. |
+
+**Top drie:** Savor, Scent en Bite.
