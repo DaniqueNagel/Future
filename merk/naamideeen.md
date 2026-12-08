@@ -1444,3 +1444,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Kaneel | Kaneel. | Warm en vertrouwd. Ook in december, met speculaas, voelt het meteen gezellig. |
 
 **Top drie:** Savor, Scent en Bite.
+
+## 8 december 2026
+
+**Invalshoek:** het Hollandse landschap. Wijde polders, dijken, molens en een horizon die je ver ziet liggen. Een landschap waar je overzicht hebt en de wind gebruikt in plaats van ertegen te vechten, net als bij AI.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Kim | De kim: een oud woord voor de horizon. | Kort, zacht en ook een gewone naam. Jij laat mensen verder kijken dan vandaag. |
+| Einder | De horizon, dichterlijk gezegd. | "Aan de einder": waar je naartoe werkt. Rustig en mooi. |
+| Verte | De verte. | "In de verte zien": vooruitkijken naar wat AI gaat brengen. |
+| Weids | Wijd en ruim. | Een weids uitzicht: ruimte en overzicht, het tegenovergestelde van AI-stress. |
+| Dijk | Een dijk. | "Een dijk van een advies": heel goed. En een dijk houdt de AI-golf in toom. |
+| Molen | Een molen. | Een molen zet wind om in werk, zoals AI. En "water op je molen": steun voor wat je al dacht. |
+| Dreef | Een lommerrijke laan. | "Op dreef zijn": lekker op gang komen. Precies wat klanten na jouw hulp zijn. |
+| Erf | Het erf rond een boerderij. | Je eigen erf: je eigen plek. In programmeren is "erven" (overerving) een vaste term. |
+| Brink | Het dorpsplein waar je elkaar treft. | In het Engels is "on the brink" op de rand van iets nieuws. Een ontmoetingsplek voor AI. |
+| Terp | Een heuvel waar je droog staat bij hoogwater. | Een veilige plek als de AI-vloed komt. Kort en eigen. |
+| Akker | Een akker. | Zaaien en oogsten: wat je vandaag leert, levert morgen op. |
+| Meadow | Een weide. | Zacht Engels woord voor rust en ruimte. Voelt open en vriendelijk. |
+| Wind | De wind. | "Wind mee": AI als wind in de rug in plaats van tegenwind. |
+| Klaver | Klaver. | Een klavertje vier brengt geluk. Rond en vriendelijk van klank. |
+| Riet | Riet langs de sloot. | Riet buigt mee met de wind maar breekt niet: meebewegen met AI zonder te knakken. |
+
+**Top drie:** Dreef, Brink en Verte.
