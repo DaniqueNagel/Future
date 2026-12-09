@@ -1468,3 +1468,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Riet | Riet langs de sloot. | Riet buigt mee met de wind maar breekt niet: meebewegen met AI zonder te knakken. |
 
 **Top drie:** Dreef, Brink en Verte.
+
+## 9 december 2026
+
+**Invalshoek:** internet en de browser. Woorden die iedereen dagelijks op een scherm ziet, maar die ook een gewone, menselijke betekenis hebben. Techie en herkenbaar tegelijk, zonder dat iemand zich buitengesloten voelt.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Link | Een verbinding, een koppeling. | Jij bent de link tussen mensen en AI. En in het Nederlands is "link" ook spannend: AI voelt link, jij maakt het veilig. |
+| Cookie | Een koekje. | Ook de bekende cookie op websites. Een koekje bij de koffie, met een knipoog naar het web. |
+| Feed | Voeden, eten geven. | Een social feed. Jij voedt mensen met precies de AI-kennis die ze nodig hebben. |
+| Cache | Een geheime bergplaats, een voorraad. | In computers het geheugen dat dingen snel bij de hand houdt. Jij helpt mensen een voorraadje AI-kennis op te bouwen. |
+| Host | Gastheer of gastvrouw. | Ook de webhost waar een site op draait. Jij ontvangt mensen gastvrij in de wereld van AI. |
+| Browse | Rondkijken, grasduinen. | Zoals je door een winkel of het web struint: rustig ontdekken zonder druk. |
+| Hub | Een knooppunt, een centrum. | De plek waar alles samenkomt. Kort en rond van klank. |
+| Bookmark | Een boekenlegger. | Ook een bladwijzer in je browser. Een plek waar je altijd naar terugkomt. |
+| Undo | Ongedaan maken. | Ctrl+Z: je kunt niks kapotmaken. Precies het gevoel dat mensen nodig hebben om AI te durven proberen. |
+| Save | Redden, en bewaren. | Opslaan in je computer, maar ook "to save the day". Jij redt mensen uit de AI-chaos. |
+| Preview | Een voorvertoning. | Een voorproefje van wat AI voor je kan doen, voordat je erin stapt. |
+| Domain | Een domein, een vakgebied. | Ook een webdomein. "Your domain": jouw vak, met AI erbij. |
+| Ether | De lucht, de radio-ether. | Ook Ethernet, het netwerk. Iets dat overal is, net als AI, maar wat je niet ziet. |
+| Mesh | Een gaas, een vlechtwerk. | Ook een mesh-netwerk waarin alles met elkaar praat. Mensen en AI, verweven. |
+| Tag | Een label. | Klinkt als het Nederlandse "dag!": een vriendelijke groet. En "tag, you're it": tikkertje. |
+
+**Top drie:** Host, Undo en Bookmark.
