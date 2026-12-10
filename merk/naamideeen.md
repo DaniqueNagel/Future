@@ -1492,3 +1492,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Tag | Een label. | Klinkt als het Nederlandse "dag!": een vriendelijke groet. En "tag, you're it": tikkertje. |
 
 **Top drie:** Host, Undo en Bookmark.
+
+## 10 december 2026
+
+**Invalshoek:** de ochtend en een nieuw begin. Voor de meeste mensen is het met AI nog vroeg in de ochtend: het wordt net licht, je wordt wakker en je ziet de dag voor je liggen. Woorden over beginnen, wakker worden en het eerste licht.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Ochtend | De ochtend. | Met AI zijn we nog maar net begonnen. Jij helpt mensen goed de dag in te gaan. |
+| Gloor | Een zwak schijnsel, een "gloor van hoop". | "Het begint te gloren": het begint je te dagen. Dat moment van "o, zo werkt het". |
+| Rise | Opkomen, opstaan. | "Rise and shine": tijd om op te staan. En ook groeien, omhooggaan. |
+| Early | Vroeg. | Een "early adopter": iemand die als eerste nieuwe technologie omarmt. Jij maakt van gewone mensen early adopters. |
+| Fris | Fris. | Fris beginnen, met een frisse blik. Kort en Nederlands. |
+| Begin | Het begin. | Een woord dat in het Nederlands en Engels hetzelfde is. "Begin hier": de eerste stap. |
+| Rooster | Een haan, in het Engels. | In het Nederlands is een rooster een planning, of een raster. De haan maakt je wakker, het rooster geeft structuur. Ook een knipoog naar het grid in design. |
+| Wekker | Een wekker. | Een wake-up call: tijd om met AI aan de slag te gaan. Vriendelijk, niet streng. |
+| Ontbijt | Het ontbijt. | Een ontbijtsessie: AI leren bij een kop koffie en een croissant. Warm en laagdrempelig. |
+| Bron | Een bron, een waterbron. | Waar alles begint. In tech is "source" de bron van een programma. |
+| Knop | Een bloemknop, én een knop om op te drukken. | Twee lagen in één Nederlands woord: iets dat op het punt staat open te gaan, en de knop waarmee je AI aanzet. |
+| Daglicht | Daglicht. | "Aan het daglicht brengen": zichtbaar maken wat eerst verborgen was. Zo maak jij AI helder. |
+| Prima | Prima, goed. | In het Latijn betekent prima "de eerste". Een alledaags Nederlands woord met een positieve klank. |
+| Sunrise | Zonsopgang. | Het moment dat alles zichtbaar wordt. Warm, open en zacht van klank. |
+| Sprout | Een spruit, een scheut. | Iets kleins dat begint te groeien. Fris en vriendelijk Engels. |
+
+**Top drie:** Knop, Early en Gloor.
