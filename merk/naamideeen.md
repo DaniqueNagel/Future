@@ -1516,3 +1516,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Sprout | Een spruit, een scheut. | Iets kleins dat begint te groeien. Fris en vriendelijk Engels. |
 
 **Top drie:** Knop, Early en Gloor.
+
+## 11 december 2026
+
+**Invalshoek:** kleding en aankleden. AI moet je passen als een goede jas: op maat, comfortabel en zonder gedoe. In het Nederlands zitten veel uitdrukkingen in kleding verstopt, en een paar woorden hebben een techlaag.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Mouw | Een mouw. | "Iets uit je mouw schudden": iets moeiteloos doen. En "de handen uit de mouwen steken". |
+| Mantel | Een mantel. | Warm en beschermend. Ook "mantelzorg": zorgen voor een ander. |
+| Pocket | Een broekzak. | AI "in your pocket": altijd bij de hand. Ook een pocketboekje: klein en handig. |
+| Zip | Een rits. | Ook een zip-bestand: veel informatie compact ingepakt. En "zippy": vlot en energiek. |
+| Hoodie | Een trui met capuchon. | Het uniform van de techwereld, maar dan gezellig. Laagdrempelig en informeel. |
+| Vest | Een vest. | Warm en vertrouwd. In het Engels zit vest in "invest": investeren in jezelf. |
+| Cape | Een cape. | De cape van een superheld: AI geeft je superkrachten. Ook een kaap: een uitkijkpunt aan zee. |
+| Hoed | Een hoed. | "Hoeden" betekent ook beschermen, zoals in behoeden. En "petje af": respect. |
+| Plooi | Een plooi in stof. | "In de plooi vallen": alles valt op zijn plek. Precies wat er gebeurt als AI ineens klikt. |
+| Outfit | Een outfit. | In het Engels is een outfit ook een klein bedrijf of team. Een knipoog naar je eigen zaak. |
+| Comfort | Comfort, gemak. | Je stapt uit je comfortzone, maar bij jou voelt dat juist comfortabel. |
+| Kapstok | Een kapstok. | "Een kapstok bieden": een structuur waar je je kennis aan ophangt. Dat is wat jouw leerroute doet. |
+| Badge | Een embleem, een badge. | Een badge verdien je als je iets hebt geleerd. Ook in apps en games bekend. |
+| Schort | Een schort. | "Wat schort eraan?": wat gaat er mis? Jij lost op wat er schort. Wel wat korte klank. |
+| Trui | Een trui. | Warm en Hollands. "De gele trui" in de Tour: koploper zijn. |
+
+**Top drie:** Plooi, Kapstok en Mouw.
