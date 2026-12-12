@@ -1540,3 +1540,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Trui | Een trui. | Warm en Hollands. "De gele trui" in de Tour: koploper zijn. |
 
 **Top drie:** Plooi, Kapstok en Mouw.
+
+## 12 december 2026
+
+**Invalshoek:** fotografie. Een goede foto draait om scherpstellen, licht en weglaten wat niet belangrijk is. Dat is ook wat je met AI doet: in beeld brengen wat ertoe doet. Als ontwerper ken je deze woorden, en een paar hebben een techlaag.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Snapshot | Een momentopname. | In tech ook een snapshot: een vastgelegde stand van zaken. Jij laat zien waar iemand nu staat met AI. |
+| Bokeh | Het zachte, wazige deel van een foto, zodat het onderwerp opvalt. | De ruis verdwijnt naar de achtergrond, wat telt komt scherp in beeld. Een woord dat ontwerpers kennen. |
+| Raw | Een onbewerkt fotobestand. | Puur en echt, zonder filter. Eerlijk advies over AI, zonder poespas. |
+| Macro | Een close-upfoto van iets kleins. | In computers is een macro een kleine automatisering: één klik, veel werk gedaan. Precies wat AI kan. |
+| Picture | Een foto, een plaatje. | "Get the picture": snap je het? Dat is het moment waar jij naartoe werkt. |
+| Statief | Een driepoot onder de camera. | Stabiel houvast, zodat je scherpe beelden maakt. Jij bent het statief onder het werk met AI. |
+| Darkroom | De donkere kamer. | Waar een foto langzaam zichtbaar wordt. Zo wordt AI ook stap voor stap duidelijk. |
+| Lichtval | Hoe het licht ergens op valt. | Met de juiste lichtval zie je ineens wat je eerst miste. Mooi Nederlands woord. |
+| Contrast | Contrast. | Door contrast zie je het verschil. Jij maakt het verschil tussen ruis en nut zichtbaar. |
+| Portret | Een portret. | Persoonlijk en menselijk: AI-advies dat past bij wie je bent. |
+| Detail | Een detail. | "Oog voor detail": wat je als ontwerper meebrengt. |
+| Closeup | Van dichtbij. | Persoonlijke begeleiding, dichtbij in plaats van op afstand. |
+| Scherp | Scherp. | "Scherpstellen": zorgen dat het beeld klopt. Wel wat hardere klank. |
+| Moment | Een moment. | Het "aha-moment": wanneer AI ineens klikt. |
+| Album | Een fotoalbum. | Een verzameling van alles wat je hebt geleerd. Rond en vriendelijk van klank. |
+
+**Top drie:** Picture, Macro en Lichtval.
