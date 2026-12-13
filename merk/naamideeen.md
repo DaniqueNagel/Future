@@ -1564,3 +1564,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Album | Een fotoalbum. | Een verzameling van alles wat je hebt geleerd. Rond en vriendelijk van klank. |
 
 **Top drie:** Picture, Macro en Lichtval.
+
+## 13 december 2026
+
+**Invalshoek:** de feestdagen en december.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Advent | De weken van verwachting voor Kerst | "The advent of AI": de komst van AI, en jij begeleidt die |
+| Spar | Kerstboom, een naaldboom | Sparren: samen hardop meedenken, precies wat je doet |
+| Fireside | Bij het haardvuur | Een "fireside chat": een rustig, eerlijk gesprek over AI |
+| Piek | De top van de kerstboom | Het hoogtepunt, en je helpt mensen niet te piekeren |
+| Kroon | Kroon, of de kroonluchter | De kroon op je werk zetten met AI |
+| Krans | Een kring van groen aan de deur | Samenkomen in een kring, en een lauwerkrans voor wat je bereikt |
+| Holly | Hulst, groen met rode bessen | Klinkt als Holland en holistisch, zacht en open |
+| Slinger | Feestslinger | Een motor aanslingeren: je helpt mensen op gang |
+| Den | Dennenboom | In het Engels een fijne werkkamer: een plek om rustig te leren |
+| Spruce | Engels voor spar | "Spruce up": je werk opfrissen met AI |
+| Unwrap | Een cadeau uitpakken | AI uitpakken en laten zien wat erin zit |
+| Snug | Knus, warm binnen | Een "snug fit": AI die precies bij je past |
+| Cheer | Gejuich, een feestelijke groet | Mensen aanmoedigen die net beginnen |
+| Crystal | Kristal, glinsterend en helder | "Crystal clear": AI glashelder uitgelegd |
+| Angel | Engel in de boom | Een "angel" is in de techwereld iemand die nieuwe ideeën op weg helpt |
+
+**Top drie:** Advent, Spar en Fireside.
