@@ -1588,3 +1588,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Angel | Engel in de boom | Een "angel" is in de techwereld iemand die nieuwe ideeën op weg helpt |
 
 **Top drie:** Advent, Spar en Fireside.
+
+## 14 december 2026
+
+**Invalshoek:** de telefoon en de smartphone.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Roam | Roaming: je telefoon werkt ook buiten je eigen netwerk | Vrij rondzwerven en ontdekken, ook buiten je comfortzone |
+| Notch | De inkeping boven in je scherm | "A notch up": je werk een tandje hoger zetten |
+| Lijn | De telefoonlijn | "Aan de lijn", en samen een lijn uitzetten |
+| Ring | De telefoon gaat over | "Give me a ring": bel gerust, en een kring van mensen |
+| Call | Een telefoongesprek | "A good call": een goede beslissing over AI |
+| Unlock | Je telefoon ontgrendelen | Mogelijkheden ontsluiten die er al waren |
+| Hotline | Een directe lijn voor hulp | Je vaste nummer voor AI-vragen |
+| Speaker | De luidspreker | Ook een spreker op een podium, zoals jij bij workshops |
+| Callback | Iemand terugbellen | In code een functie die later terugkomt, en een grap die terugkeert |
+| Flip | Een klaptelefoon | "Flip the script": anders naar je werk kijken |
+| Icon | Een icoontje op je scherm | Ook een voorbeeldfiguur: iemand naar wie je opkijkt |
+| Widget | Een klein hulpblok op je beginscherm | Klein, handig en altijd binnen handbereik |
+| Verbind | Verbinding maken met het netwerk | Mensen en techniek met elkaar verbinden |
+| Beltoon | Het geluidje van je telefoon | Je eigen toon zetten, herkenbaar uit duizenden |
+| Dots | De drie puntjes als iemand typt | Er komt iets aan: het moment vlak voor het antwoord |
+
+**Top drie:** Roam, Notch en Lijn.
