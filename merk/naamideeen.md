@@ -1612,3 +1612,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Dots | De drie puntjes als iemand typt | Er komt iets aan: het moment vlak voor het antwoord |
 
 **Top drie:** Roam, Notch en Lijn.
+
+## 15 december 2026
+
+**Invalshoek:** onder water en de zee in de diepte.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Fathom | Vadem: een oude maat voor diepte | "To fathom": iets doorgronden, precies wat je mensen met AI leert |
+| Kust | De kustlijn | "De kust is veilig": je kunt rustig beginnen |
+| Tide | Het getij | "Turn the tide": het tij keren voor wie achterloopt |
+| Dive | Duiken | Een "deep dive": samen grondig induiken |
+| Buoy | Een boei op het water | Een boei markeert de veilige route, net als jij |
+| Deep | Diep water | Deep learning, de techniek achter AI |
+| Surface | Het wateroppervlak | "To surface": iets boven water halen |
+| Float | Blijven drijven | In code is een float een kommagetal, en jij houdt mensen drijvende |
+| Pod | Een groep dolfijnen | Ook een podcast, of een pod in de cloud |
+| Oyster | Een oester | "The world is your oyster": de wereld ligt open |
+| Seal | Een zeehond | Ook een zegel: "a seal of approval" |
+| Lagoon | Een lagune, beschut en rustig water | Een veilige plek om te leren zwemmen |
+| Snorkel | Snorkelen, net onder het oppervlak | De makkelijke instap: je kijkt al onder water zonder diep te gaan |
+| Dolphin | Een dolfijn | Dolfijnen begeleidden volgens oude verhalen schepen naar de haven |
+| Sea | De zee | Klinkt als "see": zien wat er mogelijk is |
+
+**Top drie:** Fathom, Kust en Tide.
