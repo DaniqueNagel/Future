@@ -1636,3 +1636,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Sea | De zee | Klinkt als "see": zien wat er mogelijk is |
 
 **Top drie:** Fathom, Kust en Tide.
+
+## 16 december 2026
+
+**Invalshoek:** wetenschap en natuurkunde.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Model | Een wetenschappelijk model | Ook een AI-model, en een rolmodel dat laat zien hoe het kan |
+| Lading | Elektrische lading | "De lading dekken": precies zeggen wat het is, zonder poespas |
+| Proton | Een positief geladen deeltje | Een positieve kijk op AI, in de kern van alles |
+| Synaps | De verbinding tussen hersencellen | Neurale netwerken, en de klik als iets ineens begrepen wordt |
+| Quantum | De kleinste hoeveelheid energie | "A quantum leap": een grote sprong vooruit |
+| Impuls | Een duw die beweging geeft | Mensen een impuls geven om te beginnen |
+| Magnet | Een magneet | Iets dat mensen aantrekt en bij elkaar houdt |
+| Flux | Stroming in de natuurkunde | "In flux": alles verandert, en jij helpt meebewegen |
+| Fusion | Kernfusie, samensmelten | Mens en AI die samen meer kunnen |
+| Factor | Een factor in een formule | De X-factor: wat jouw werk net anders maakt |
+| Stelling | Een wiskundige stelling | "Stelling nemen": een duidelijke mening over AI |
+| Graph | Een grafiek | Een knowledge graph: kennis die met elkaar verbonden is |
+| Beta | Een testversie | Iedereen is nog "in beta" met AI, en dat is prima |
+| Pool | Een pool van een magneet | Ook een pool van talent, of een zwembad om in te leren zwemmen |
+| Logic | Logica | AI moet logisch voelen, niet magisch |
+
+**Top drie:** Model, Lading en Proton.
