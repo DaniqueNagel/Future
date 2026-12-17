@@ -1660,3 +1660,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Logic | Logica | AI moet logisch voelen, niet magisch |
 
 **Top drie:** Model, Lading en Proton.
+
+## 17 december 2026
+
+**Invalshoek:** kunst en het museum.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Relief | Reliëf: een beeld dat uit de muur komt | In het Engels ook opluchting: "what a relief", AI blijkt te doen |
+| Curate | Cureren: kiezen wat in de tentoonstelling komt | Uit al het AI-aanbod kiezen wat er echt toe doet |
+| Contour | De omtreklijn van een tekening | De contouren schetsen: eerst de hoofdlijnen, dan de details |
+| Motief | Een terugkerend patroon in een kunstwerk | Ook je motief: de reden waarom je AI wilt leren |
+| Abstract | Abstracte kunst | In code een abstractie, en een abstract is een korte samenvatting |
+| Kijk | Kijken naar kunst | "Een andere kijk": AI zien vanuit jezelf |
+| Spotlight | Het licht op een kunstwerk | Jouw werk in de spotlight zetten |
+| Collage | Plakwerk van losse stukjes | AI combineert stukjes tot iets nieuws, net als jij |
+| Label | Het bordje naast een kunstwerk | AI leert van gelabelde data, en jij geeft dingen een naam |
+| Ode | Een gedicht als eerbetoon | "Ode" zit verstopt in "code" |
+| Studie | Een voorstudie of oefenschets | Proberen mag: elke studie hoeft nog niet af |
+| Krijt | Tekenkrijt | Je kunt het uitvegen en opnieuw beginnen, zonder angst |
+| Pigment | Het poeder dat verf kleur geeft | Wat jouw werk zijn eigen kleur geeft |
+| Show | Een tentoonstelling | "Show, don't tell": laten zien in plaats van uitleggen |
+| Sculpt | Beeldhouwen | Je werk vormgeven, laagje voor laagje |
+
+**Top drie:** Relief, Curate en Contour.
