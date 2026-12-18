@@ -1684,3 +1684,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Sculpt | Beeldhouwen | Je werk vormgeven, laagje voor laagje |
 
 **Top drie:** Relief, Curate en Contour.
+
+## 18 december 2026
+
+**Invalshoek:** de bakkerij en zelf bakken.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Gist | Gist laat deeg rijzen | In het Engels betekent "gist" de kern: het punt waar het om draait |
+| Starter | Een zuurdesemstarter | Ook een starterspakket: voor wie net begint met AI |
+| Desem | Zuurdesem, dat leeft en groeit met tijd | Kennis die je voedt en doorgeeft, net als een desem |
+| Bloem | Bloem om mee te bakken | Ook een bloem: iets dat open bloeit |
+| Garde | Een garde om mee te kloppen | "De nieuwe garde": de mensen die vooroplopen |
+| Knead | Kneden | Klinkt als "need": waar mensen echt behoefte aan hebben |
+| Recept | Een recept | Een goede prompt is een recept, en dit is jouw recept voor succes |
+| Deeg | Deeg dat nog kneedbaar is | Je werk is nog te vormen, AI helpt kneden |
+| Dough | Engels voor deeg | Ook straattaal voor geld: AI die iets oplevert |
+| Bake | Bakken | Geen "half-baked" ideeën: AI die echt af is |
+| Oven | Een oven | "In de oven": iets moois is in de maak |
+| Whisk | Een garde, of kloppen | "Whisk away": meegenomen worden naar iets nieuws |
+| Golden | Goudbruin uit de oven | Precies goed, niet te licht en niet te donker |
+| Icing | Glazuur op een taart | "The icing on the cake": de kers op de taart |
+| Brood | Brood | "Je brood verdienen": AI die je werk echt helpt |
+
+**Top drie:** Gist, Starter en Desem.
