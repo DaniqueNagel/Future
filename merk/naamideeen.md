@@ -1708,3 +1708,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Brood | Brood | "Je brood verdienen": AI die je werk echt helpt |
 
 **Top drie:** Gist, Starter en Desem.
+
+## 19 december 2026
+
+**Invalshoek:** kaarten lezen en cartografie.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Spoor | Een spoor of pad op de kaart | "Op het goede spoor": je helpt mensen de juiste richting op |
+| Bearing | Peiling: de richting op je kompas | "Get your bearings": je oriënteren in iets nieuws |
+| Legend | De legenda van een kaart | Wat alle tekens betekenen, en een legend is iemand die indruk maakt |
+| Noord | Het noorden | Wie "het noorden kwijt" is, helpt jij het terug te vinden |
+| Landmark | Een herkenningspunt | Ook een mijlpaal: een moment dat je bijblijft |
+| Afslag | Een afslag op de route | Samen de juiste afslag nemen |
+| Shortcut | Een kortere weg | Ook een snelkoppeling op je computer |
+| Fork | Een splitsing in de weg | In code maak je een fork om je eigen versie te bouwen |
+| Lat | Latitude: de breedtegraad | "De lat hoog leggen", maar haalbaar |
+| Schaal | De schaal van een kaart | "Op schaal": AI die past bij de grootte van je bedrijf |
+| Grens | Een grens op de kaart | Grenzen verleggen, en weten waar die van AI liggen |
+| Verken | Verkennen | Nieuw terrein verkennen, stap voor stap |
+| Terrain | Het terrein | AI is nieuw terrein, en jij kent de weg |
+| Globe | Een wereldbol | De hele wereld in je handen |
+| Explore | Ontdekken | De knop waarmee een avontuur begint |
+
+**Top drie:** Spoor, Bearing en Legend.
