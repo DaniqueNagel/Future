@@ -1732,3 +1732,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Explore | Ontdekken | De knop waarmee een avontuur begint |
 
 **Top drie:** Spoor, Bearing en Legend.
+
+## 20 december 2026
+
+**Invalshoek:** het bureau en kantoorspullen.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Kladblok | Een blok om iets op te kladden | Een veilige plek om met AI te proberen, fouten mogen |
+| Highlight | Markeren met een markeerstift | Ook een hoogtepunt: wat je onthoudt na een sessie |
+| Notebook | Een schrift | In de techwereld een notebook waarin je code en uitleg mengt |
+| Potlood | Een potlood | "Met potlood": voorlopig, je kunt het altijd aanpassen |
+| Lade | Een bureaulade | "Uit de bovenste la": van de beste kwaliteit |
+| Whiteboard | Een whiteboard | Samen hardop schetsen hoe AI in je werk past |
+| Clipboard | Een klembord | Op je computer de plek waar wat je kopieert even wacht |
+| Folder | Een map op je computer | Ook een folder met uitleg: AI in één overzicht |
+| Ordner | Een ordner | Orde in de chaos van AI-tools |
+| Planner | Een planner | Je AI-plan, stap voor stap uitgezet |
+| Copy | Kopiëren | "Copy" is ook tekst, en AI helpt je met schrijven |
+| Paste | Plakken | Van copy-paste naar zelf begrijpen |
+| Bureau | Een bureau om aan te werken | Ook een bureau als bedrijf: jouw adviesbureau |
+| Archief | Een archief | Wat AI van je documenten leert, komt uit je archief |
+| Binder | Een ringband | Wat alles bij elkaar houdt |
+
+**Top drie:** Kladblok, Highlight en Notebook.
