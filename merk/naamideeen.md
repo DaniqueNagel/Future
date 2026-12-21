@@ -1756,3 +1756,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Binder | Een ringband | Wat alles bij elkaar houdt |
 
 **Top drie:** Kladblok, Highlight en Notebook.
+
+## 21 december 2026
+
+**Invalshoek:** bloemen en planten.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Stem | De stengel van een bloem | In het Engels ook STEM (techniek en wetenschap), en in het Nederlands je eigen stem |
+| Roos | Een roos | De windroos op een kompas, en "op rozen zitten": alles loopt goed |
+| Scheut | Een nieuwe scheut aan een plant | Nieuwe groei, en "een scheutje AI" in je werk |
+| Rank | Een rank die zich vastgrijpt en omhoog klimt | In het Engels een ranking: hoger komen |
+| Ent | Een ent: een tak op een andere plant zetten | AI op je bestaande werk enten, zodat beide sterker worden |
+| Kas | Een kas waarin planten beschut groeien | Een veilige plek waar je AI kunt laten groeien |
+| Petal | Een bloemblaadje | Blaadje voor blaadje ontdekken, zacht en open |
+| Tulp | De tulp, het Hollandse icoon | Hollandse nuchterheid over AI |
+| Daisy | Een madeliefje | "Daisy Bell" was het eerste lied dat een computer zong |
+| Boeket | Een bos bloemen | Een zorgvuldig gekozen selectie AI-tools |
+| Pluk | Bloemen plukken | "Pluk de dag", en pluk wat je nodig hebt uit AI |
+| Veld | Een bloemenveld | Je werkveld, en in data een veld vol informatie |
+| Florist | Een bloemist | Iemand die met oog en hand iets moois samenstelt |
+| Gieter | Een gieter | Aandacht en water geven, zodat het groeit |
+| Orchid | Een orchidee | Heeft wat aandacht nodig, en bloeit daarna jarenlang |
+
+**Top drie:** Stem, Roos en Scheut.
