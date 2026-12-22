@@ -1780,3 +1780,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Orchid | Een orchidee | Heeft wat aandacht nodig, en bloeit daarna jarenlang |
 
 **Top drie:** Stem, Roos en Scheut.
+
+## 22 december 2026
+
+**Invalshoek:** de trein en het station.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Instap | Instappen in de trein | Het instapniveau: precies waar beginners met AI starten |
+| Perron | Het perron waar je op de trein wacht | De plek waar je reis begint, rustig en overzichtelijk |
+| Sein | Een spoorsein dat zegt wanneer je kunt rijden | "Een seintje geven": jij laat weten wanneer het veilig is |
+| Traject | Het traject van de trein | Een leertraject op maat |
+| Loket | Het loket op het station | Jouw AI-loket: de plek waar je met elke vraag terechtkunt |
+| Platform | Engels voor perron | Ook een techplatform, en een podium voor je ideeën |
+| Transfer | Overstappen | Kennisoverdracht: wat jij weet, gaat over op je klant |
+| Vertrek | Het vertrek van de trein | Je vertrekpunt, en het moment dat je echt begint |
+| Tunnel | Een tunnel | Licht aan het eind van de tunnel |
+| Board | Instappen | "On board": iedereen mee, en ook een bord om op te schetsen |
+| Engine | De locomotief | Ook de motor achter software |
+| Retour | Een retourtje, heen en terug | Je krijgt iets terug: return on investment |
+| Station | Een treinstation | Elk station is een stap verder op je route |
+| Express | Een sneltrein | Zonder omwegen, en "express yourself" |
+| Ride | Een rit | "Enjoy the ride": AI leren mag leuk zijn |
+
+**Top drie:** Instap, Perron en Sein.
