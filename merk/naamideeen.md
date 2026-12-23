@@ -1804,3 +1804,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Ride | Een rit | "Enjoy the ride": AI leren mag leuk zijn |
 
 **Top drie:** Instap, Perron en Sein.
+
+## 23 december 2026
+
+**Invalshoek:** kamperen en buitenleven.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Rope | Een touw | "Learn the ropes": de kneepjes van het vak leren |
+| Bivak | Een eenvoudig kamp voor één nacht | "Je bivak opslaan": je ergens thuis gaan voelen, ook in AI |
+| Rugzak | Een rugzak | Wat je meeneemt: na een sessie heb je een volle rugzak |
+| Tent | Een tent | Een plek die je overal kunt opzetten, en waar je samen schuilt |
+| Camp | Een kamp | Een bootcamp, en mensen die "in jouw camp" staan |
+| Vuur | Een kampvuur | Het vuur aanwakkeren: zin krijgen om met AI te beginnen |
+| Cabin | Een blokhut | Een warme, rustige plek midden in de wildernis van AI |
+| Shelter | Een schuilplaats | Een veilige plek om te leren, zonder storm |
+| Toolkit | Een gereedschapskist | Jouw AI-toolkit, met precies wat je nodig hebt |
+| Kit | Een uitrusting | Een starterskit voor wie net begint |
+| Paddle | Peddelen | "Paddle your own canoe": zelf leren sturen |
+| Spade | Een schop | "Call a spade a spade": zeggen hoe het zit, zonder hype |
+| Campfire | Een kampvuur | Verhalen delen in een kring, zoals in een workshop |
+| Wandel | Wandelen | Op je eigen tempo, zonder haast |
+| Plaid | Een warme deken | Je voelt je beschermd terwijl je iets nieuws probeert |
+
+**Top drie:** Rope, Bivak en Rugzak.
