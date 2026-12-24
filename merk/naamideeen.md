@@ -1828,3 +1828,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Plaid | Een warme deken | Je voelt je beschermd terwijl je iets nieuws probeert |
 
 **Top drie:** Rope, Bivak en Rugzak.
+
+## 24 december 2026
+
+**Invalshoek:** verhalen vertellen.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Chapter | Een hoofdstuk | "A new chapter": AI als het volgende hoofdstuk in je werk |
+| Lore | Overgeleverde kennis | Wat jij weet, geef je door zoals een verhaal |
+| Ooit | Het begin van elk sprookje: "er was eens" | Ooit vond je AI ingewikkeld, nu niet meer |
+| Hero | De held van het verhaal | Je klant is de held en jij bent de gids |
+| Tale | Een vertelling | Elke klant heeft een eigen verhaal met AI |
+| Vertel | Vertellen | "Vertel eens": jij begint altijd met luisteren |
+| Spell | Een spreuk, en ook spellen | "Spell it out": jij legt het letter voor letter uit |
+| Charm | Charme, of een geluksbedeltje | Het werkt als een tierelier: "works like a charm" |
+| Rhyme | Rijm | "Rhyme and reason": AI waar je wél touw aan vast kunt knopen |
+| Myth | Een mythe | Jij ontkracht de mythes rond AI |
+| Hook | De haak die je in een verhaal trekt | Het moment dat je "hooked" raakt aan wat AI kan |
+| Clue | Een aanwijzing | Ineens heb je een clue in plaats van geen idee |
+| Verse | Een couplet | Stap voor stap, couplet voor couplet |
+| Held | De held van het verhaal | Je klant wordt de held van zijn eigen AI-verhaal |
+| Motto | Een lijfspreuk | Een duidelijke regel die je onthoudt |
+
+**Top drie:** Chapter, Lore en Ooit.
