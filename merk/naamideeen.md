@@ -1852,3 +1852,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Motto | Een lijfspreuk | Een duidelijke regel die je onthoudt |
 
 **Top drie:** Chapter, Lore en Ooit.
+
+## 25 december 2026
+
+**Invalshoek:** familie en thuiskomen.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Kin | Verwanten, je eigen mensen | Mensen bij jou voelen zich onder hun eigen soort, ook als ze geen techneut zijn |
+| Thuis | Thuis zijn | Je thuis voelen in AI, zoals op een plek die je kent |
+| Welkom | Welkom heten | Iedereen is welkom, ook wie nog niets weet |
+| Kindred | Verwant, gelijkgestemd | "Kindred spirits": je klant en jij snappen elkaar |
+| Tribe | Een stam | Een groep mensen die samen leert en elkaar helpt |
+| Clan | Een familie die bij elkaar hoort | Een community rond jouw werk |
+| Stam | De stam van een boom en van een familie | Een stevige basis waar alles uit groeit |
+| Tak | Een tak aan de stamboom | Elke klant groeit een eigen kant op |
+| Wisdom | Wijsheid | Wat ouderen doorgeven, en wat jij over AI doorgeeft |
+| Keeper | Iemand die bewaart en beschermt | "A keeper": iets of iemand die je wilt houden |
+| Care | Zorg | Je zorgt dat niemand achterblijft |
+| Warmth | Warmte | De warmte van een huiskamer, in een koude techwereld |
+| Circle | Een kring | De familiekring: samen aan tafel praten over AI |
+| Trouw | Trouw, loyaal | Je blijft naast je klant staan, ook na de sessie |
+| Erfstuk | Iets wat je doorgeeft aan de volgende generatie | Kennis die blijft en die je weer doorgeeft |
+
+**Top drie:** Kin, Thuis en Welkom.
