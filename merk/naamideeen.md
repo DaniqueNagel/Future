@@ -1876,3 +1876,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Erfstuk | Iets wat je doorgeeft aan de volgende generatie | Kennis die blijft en die je weer doorgeeft |
 
 **Top drie:** Kin, Thuis en Welkom.
+
+## 26 december 2026
+
+**Invalshoek:** autorijden en rijles.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Rijles | Een les autorijden | Jij bent de instructeur naast je klant, met een rem aan jouw kant |
+| Steer | Sturen | Jij laat mensen zelf sturen, in plaats van dat AI het stuur overneemt |
+| Pitstop | Een korte stop om bij te tanken | Een korte sessie waarna je weer vooruit kunt |
+| Mile | Een mijl | "Go the extra mile": jij doet net iets meer |
+| Bocht | Een bocht in de weg | Jij helpt mensen soepel de bocht door |
+| Turn | Een afslag, en "jouw beurt" | "Your turn": nu ga je het zelf doen |
+| Shift | Schakelen | Een omslag in hoe je werkt, zonder dat je motor afslaat |
+| Ignite | Ontsteken, de motor starten | Het moment dat het vonkje overspringt |
+| Contact | Het contactslot | Contact maken, en de sleutel omdraaien om te beginnen |
+| Fuel | Brandstof | Energie en ideeën om verder te gaan |
+| Roadtrip | Een reis met de auto | Samen onderweg, met onderweg leuke ontdekkingen |
+| Learner | Een leerling-bestuurder | Iedereen begint als leerling, en dat is oké |
+| Baan | Een rijbaan | Je eigen baan kiezen, en ook: "Dat is een baan!" |
+| Rev | Optrekken, toeren maken | Je gaat net iets sneller, op jouw tempo |
+| Cruise | Ontspannen rijden | Cruisen met AI, zonder stress |
+
+**Top drie:** Rijles, Steer en Pitstop.
