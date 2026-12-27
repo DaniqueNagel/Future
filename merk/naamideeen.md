@@ -1900,3 +1900,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Cruise | Ontspannen rijden | Cruisen met AI, zonder stress |
 
 **Top drie:** Rijles, Steer en Pitstop.
+
+## 27 december 2026
+
+**Invalshoek:** de bibliotheek.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Bieb | Zo noemt iedereen de bibliotheek | Een vertrouwde plek waar je gratis iets nieuws leert |
+| Leesclub | Een groep die samen boeken bespreekt | Samen leren en ervaringen met AI delen |
+| Dogear | Een ezelsoor in een boek | Je markeert wat belangrijk is en komt er later op terug |
+| Balie | De balie waar je hulp vraagt | Hier kun je met elke AI-vraag terecht |
+| Lezer | Iemand die leest | Jij leest mee met je klant |
+| Lees | Lezen | Je leert AI lezen en begrijpen |
+| Tip | Een leestip van de bibliothecaris | Precies de tip die je nodig hebt |
+| Pick | Een keuze van de staf ("staff pick") | Jij kiest de tools die echt werken |
+| Find | Vinden | Je vindt wat je zoekt, zonder eindeloos te zoeken |
+| Borrow | Lenen | Je leent de kennis van iemand die het al weet |
+| Volume | Een boekdeel, en het volume | "Speaks volumes": zonder ruis, maar met inhoud |
+| Quiet | De stilte van een leeszaal | Rust in een wereld vol AI-lawaai |
+| Study | Een studeerkamer | Een plek om rustig te leren |
+| Corner | Een leeshoek | Een veilig hoekje, en "around the corner" |
+| Leeslamp | Een lamp om bij te lezen | Licht precies op de plek waar je het nodig hebt |
+
+**Top drie:** Bieb, Leesclub en Dogear.
