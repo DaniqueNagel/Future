@@ -1924,3 +1924,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Leeslamp | Een lamp om bij te lezen | Licht precies op de plek waar je het nodig hebt |
 
 **Top drie:** Bieb, Leesclub en Dogear.
+
+## 28 december 2026
+
+**Invalshoek:** wintersport en de skipiste.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Lodge | Een warme berghut | Na een dag op de piste even opwarmen en bijpraten over AI |
+| Piste | Een skipiste | Een veilige, aangegeven route met een kleur die past bij je niveau |
+| Carve | Een strakke bocht maken | Je eigen lijn uitsnijden in de AI-wereld |
+| Ploeg | De sneeuwploeg, de eerste houding op ski's, en een team | Je begint rustig en hoort bij een ploeg |
+| Glij | Glijden | Soepel door de stof glijden |
+| Slope | Een helling | Een "gentle slope": geleidelijk leren, zonder steile wand |
+| Powder | Verse poedersneeuw | Het mooiste moment: als alles nieuw en onontdekt is |
+| Pole | Een skistok | Iets om op te leunen terwijl je je evenwicht vindt |
+| Cocoa | Warme chocolademelk | Een warm en toegankelijk gevoel na de kou |
+| Scarf | Een sjaal | Je blijft warm en beschermd terwijl je iets nieuws doet |
+| Sled | Een slee | Eerst gewoon plezier hebben, de techniek komt later |
+| Skate | Schaatsen | Soepel en in je eigen ritme vooruit |
+| Rink | Een ijsbaan | Een veilige plek met een rand om je aan vast te houden |
+| Edge | De stalen rand van je ski | Je krijgt grip, en ook "an edge": een voorsprong |
+| Hop | Een sprongetje | Een kleine stap die toch het verschil maakt |
+
+**Top drie:** Lodge, Piste en Carve.
