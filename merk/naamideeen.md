@@ -1948,3 +1948,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Hop | Een sprongetje | Een kleine stap die toch het verschil maakt |
 
 **Top drie:** Lodge, Piste en Carve.
+
+## 29 december 2026
+
+**Invalshoek:** oud en nieuw en goede voornemens.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Vooruit | Vooruit, verder | "Vooruit dan!": de zet om eindelijk met AI te beginnen |
+| Resolve | Een voornemen, en een probleem oplossen | Je voornemen om AI te leren, en het lukt ook echt |
+| Onward | Voorwaarts | Altijd een stap verder, zonder terug te kijken |
+| Opnieuw | Opnieuw beginnen | Een nieuw jaar, een nieuwe kans om het anders te doen |
+| Kickoff | De aftrap | Het begin van je AI-jaar |
+| Midnight | Middernacht | Het moment dat het oude jaar ophoudt en het nieuwe begint |
+| Clink | Het klinken van glazen | Het moment dat het klikt, en je proost op wat je bereikt |
+| Fizz | Bubbels in een glas | Energie en zin in iets nieuws |
+| Pledge | Een belofte | Jouw belofte: niemand blijft achter |
+| Intent | Een voornemen, een bedoeling | AI met een doel, niet zomaar omdat het kan |
+| Renew | Vernieuwen | Je werk opfrissen met nieuwe tools |
+| Reboot | Opnieuw opstarten | Een frisse start, en ook een knipoog naar techniek |
+| Ahead | Vooruit | "Ahead of the curve": je loopt net voor |
+| Stap | Een stap | Elk jaar begint met één stap |
+| Cheers | Proost | Een vrolijke toast op het nieuwe jaar met AI |
+
+**Top drie:** Vooruit, Resolve en Onward.
