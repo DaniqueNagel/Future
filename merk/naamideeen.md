@@ -1972,3 +1972,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Cheers | Proost | Een vrolijke toast op het nieuwe jaar met AI |
 
 **Top drie:** Vooruit, Resolve en Onward.
+
+## 30 december 2026
+
+**Invalshoek:** de markt en het marktplein.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Plein | Het marktplein midden in de stad | Een open plek waar iedereen elkaar tegenkomt en vragen kan stellen |
+| Waag | Het oude weeghuis op de markt | Jij weegt eerlijk af wat AI wel en niet waard is |
+| Kraam | Een marktkraam | Laagdrempelig: je loopt gewoon even langs |
+| Ruil | Ruilen | Kennis uitwisselen, en een gewoonte ruilen voor een slimmere |
+| Mand | Een boodschappenmand | Je vult je mand met precies de tools die je nodig hebt |
+| Luifel | Het afdak boven een kraam | Een beschermde plek om rustig rond te kijken |
+| Fair | Een jaarmarkt, en eerlijk | Eerlijk advies, zonder hype |
+| Forum | Het oude marktplein waar mensen samen praten | Een plek voor vragen en gesprek |
+| Haul | Wat je mee naar huis neemt | Na een sessie ga je met een volle tas naar huis |
+| Bundle | Een bundel | Kennis en tools samengebracht in één pakket |
+| Bunch | Een bos bloemen van de markt | Een mooie verzameling ideeën om mee te nemen |
+| Booth | Een kraampje op een beurs | Even binnenlopen voor advies |
+| Handel | Handel, en ook: handelen | Van weten naar doen: je gaat echt aan de slag |
+| Wares | Koopwaar | Laat zien wat AI te bieden heeft |
+| Kist | Een houten kist met waar | Een schatkist vol nuttige AI-kennis |
+
+**Top drie:** Plein, Waag en Kraam.
