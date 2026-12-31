@@ -1996,3 +1996,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Kist | Een houten kist met waar | Een schatkist vol nuttige AI-kennis |
 
 **Top drie:** Plein, Waag en Kraam.
+
+## 31 december 2026
+
+**Invalshoek:** games en computerspellen.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Checkpoint | Een punt waar je spel wordt opgeslagen | Je verliest nooit je voortgang en kunt altijd verder waar je was |
+| Coop | Samen spelen in plaats van tegen elkaar | Jij speelt mee aan dezelfde kant als je klant |
+| Guild | Een gilde van spelers die elkaar helpen | Een gemeenschap van mensen die samen AI leren, en ook een oud ambachtsgilde |
+| Lobby | De wachtruimte voordat een spel begint | Je mag even rondkijken voordat het echt begint |
+| Player | Een speler | Je klant blijft de speler, niet de AI |
+| Upgrade | Een verbetering | Je werk krijgt een upgrade |
+| Retry | Opnieuw proberen | Fouten zijn oké, je mag het gewoon opnieuw doen |
+| Replay | Opnieuw spelen | Je kunt alles terugkijken en opnieuw oefenen |
+| Combo | Een slimme combinatie van zetten | Mens en AI samen zijn sterker dan apart |
+| Skill | Een vaardigheid | Je bouwt echte skills op, stap voor stap |
+| Squad | Een team | Een vaste groep die samen optrekt |
+| Realm | Een wereld in een spel | Een nieuwe wereld om te verkennen |
+| Mana | Energie voor spreuken in een spel | De energie die je krijgt als iets ineens lukt |
+| Arcade | Een speelhal | Leren met plezier, alsof het een spel is |
+| Joystick | Een stuurknuppel | Jij houdt zelf de controle |
+
+**Top drie:** Checkpoint, Coop en Guild.
