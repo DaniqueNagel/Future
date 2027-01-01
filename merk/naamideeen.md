@@ -2020,3 +2020,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Joystick | Een stuurknuppel | Jij houdt zelf de controle |
 
 **Top drie:** Checkpoint, Coop en Guild.
+
+## 1 januari 2027
+
+**Invalshoek:** vriendschap en maatjes.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Makker | Een goede vriend, een kameraad | Een makker die met je meeloopt door de AI-wereld |
+| Handshake | Een handdruk | In techniek het moment dat twee systemen elkaar herkennen; hier mens en AI |
+| Rots | Een rots | "Een rots in de branding": jij blijft rustig als alles snel verandert |
+| Gabber | Amsterdams voor maat (ook een muziekstijl) | Gewoon een vriend die je helpt, zonder poespas |
+| Mate | Een maat | "Your AI mate": iemand die naast je staat |
+| Friend | Een vriend | AI zonder drempel, gewoon met een vriend |
+| Vriend | Een vriend | Vriendelijk en eerlijk advies |
+| Trust | Vertrouwen | Vertrouwen in AI, en in jezelf |
+| Vertrouw | Vertrouwen | "Vertrouw maar": jij maakt het veilig |
+| Backup | Een reservekopie, en iemand die je steunt | "I've got your back": jij bent de steun achter je klant |
+| Shoulder | Een schouder | Een schouder om op te leunen, en "shoulder to shoulder" |
+| Hug | Een knuffel | Warm en geruststellend, precies wat techniek vaak mist |
+| Loyal | Trouw | Je blijft je klant helpen, ook na de sessie |
+| Highfive | Een high five | Het feestmoment als iets lukt |
+| Neighbor | Een buur | De behulpzame buur die al weet hoe het werkt |
+
+**Top drie:** Makker, Handshake en Rots.
