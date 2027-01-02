@@ -2044,3 +2044,27 @@ Zet een sterretje achter een naam die je aanspreekt, of geef je favorieten door 
 | Neighbor | Een buur | De behulpzame buur die al weet hoe het werkt |
 
 **Top drie:** Makker, Handshake en Rots.
+
+## 2 januari 2027
+
+**Invalshoek:** vormen en meetkunde.
+
+| Naam | Betekenis | Knipoog |
+|---|---|---|
+| Draai | Een draaiing | "Je draai vinden": je voelt je ineens op je gemak met AI |
+| Prisma | Een glazen prisma dat licht breekt | Eén ingewikkelde straal wordt een heldere regenboog van mogelijkheden |
+| Punt | Een punt | "To the point", en de punt op de i |
+| Orb | Een bol of lichtbol | Rond en zacht, een beetje magisch, zoals AI voelt |
+| Vertex | Een hoekpunt waar lijnen samenkomen | Het punt waar mens en techniek elkaar raken |
+| Midden | Het midden | Je staat midden in je werk, met AI aan je zij |
+| Balance | Evenwicht | De balans tussen mens en machine |
+| Form | Een vorm | Je geeft AI een vorm die bij jou past |
+| Figuur | Een figuur | "Een goed figuur slaan" met AI |
+| Swirl | Een krul of draaikolk | Speels en creatief, zonder strakke regels |
+| Curl | Een krul | Een zachte bocht, en ook een techcommando om iets op te halen |
+| Oval | Een ovaal | Rond en open, zonder scherpe hoeken |
+| Kwart | Een kwart | Elke kwart stap telt |
+| Vlak | Een vlak | Alles wordt overzichtelijk, zonder hobbels |
+| Sphere | Een bol, een sfeer | Je eigen "sphere" in AI, een wereld waarin je je thuis voelt |
+
+**Top drie:** Draai, Prisma en Punt.
